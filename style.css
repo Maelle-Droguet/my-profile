@@ -1,0 +1,104 @@
+/* --- Styles Généraux --- */
+body {
+    background-color: #FFC0CB; /* Rose clair pour tout le site */
+    color: #333; /* Couleur du texte principal (gris très foncé pour lisibilité) */
+    font-family: "Arimo", sans-serif;
+    margin: 0;
+    padding: 20px; /* Un peu d'espace sur les côtés sur mobile */
+}
+
+/* --- Typographie (Titres en NOIR) --- */
+h1, h2 {
+    font-family: "Arimo", sans-serif;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: black; /* Force les titres en noir */
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+/* --- Liens --- */
+a {
+    text-decoration: none;
+    color: #3498db; /* Bleu pour les liens par défaut */
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: black; /* Les liens deviennent noirs au survol */
+}
+
+/* --- Bouton Spécifique (Ecuries Baltik) --- */
+.btn-blue {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-blue:hover {
+    background-color: yellow;
+    color: blue;
+}
+
+/* --- Conteneur et Cartes --- */
+.container {
+    max-width: 700px; /* Utilisation de max-width pour le responsive */
+    margin: 40px auto;
+}
+
+.card-white {
+    background-color: #FFD1DC; /* Un rose légèrement différent pour détacher les cartes, ou mettez #FFC0CB pour le même rose partout */
+    padding: 40px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1); /* Ombre plus douce */
+    border-radius: 8px;
+    margin: 20px 0px;
+    text-align: center;
+}
+
+/* --- Image en Cercle --- */
+.img-circle {
+    border-radius: 50%; /* Image ronde à 50% */
+    width: 100px;
+    height: 100px; /* Hauteur égale à la largeur pour un cercle parfait */
+    object-fit: cover; /* Empêche l'image d'être déformée */
+    border: 3px solid white; /* Optionnel: un petit bord blanc autour */
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2); /* Optionnel: une petite ombre */
+}
+
+/* --- Icônes Réseaux Sociaux --- */
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Espace entre les icônes */
+    margin-top: 20px;
+}
+
+.list-inline i {
+    font-size: 35px;
+    color: #333; /* Couleur des icônes */
+    transition: transform 0.2s ease;
+}
+
+.list-inline a:hover i {
+    color: black;
+    transform: scale(1.1); /* Légère animation au survol */
+}
+
+/* --- Design Responsive (Mobile) --- */
+@media (max-width: 760px) {
+    .container {
+        width: 100%; /* Prend
